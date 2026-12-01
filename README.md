@@ -1,4 +1,4 @@
-# React Most Wanted
+si# React Most Wanted
 
 React Most Wanted is a set of starter kits, tools, features, and best practices that you can choose from and use around your React projects.
 
@@ -39,7 +39,9 @@ Thanks to [GitBook ](https://www.gitbook.com/)for providing us a great documenta
 
 ## License
 
- This project uses the [MIT license](https://github.com/TarikHuber/react-most-wanted/blob/master/LICENSE).
+ This project uses the [MIT license](https://github.com/TarikHuber/react-most-wanted/blob/mast<img width="1080" height="2400" alt="1000015864" src="https://github.com/user-attachments/assets/ba1a3069-545d-4c5b-a634-529edca7e775" />
+<img width="1080" height="2400" alt="1000015864" src="https://github.com/user-attachments/assets/14a38080-27b5-4313-ad74-ae94f127b61d" />
+er/LICENSE).
 
 
 
